@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edukasi Interaktif: Stunting</title>
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(to bottom, #f8f9fa, #e9ecef);
+            color: #333;
+        }
+        header {
+            background: linear-gradient(45deg, #ffcccc, #ccffcc, #ccccff, #ffffff);
+            color: #333;
+            text-align: center;
+            padding: 20px;
+            font-size: 2em;
+            font-weight: bold;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+        }
+        section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        h2 {
+            color: #4a90e2;
+            border-bottom: 2px solid #4a90e2;
+            padding-bottom: 10px;
+        }
+        .interactive {
+            cursor: pointer;
+            background: #ffcccc;
+            padding: 10px;
+            border-radius: 5px;
+            margin: 10px 0;
+            transition: background 0.3s;
+        }
+        .interactive:hover {
+            background: #ccffcc;
+        }
+        .reveal {
+            display: none;
+            margin-top: 10px;
+            padding: 10px;
+            background: #ccccff;
+            border-radius: 5px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+        iframe {
+            width: 100%;
+            height: 315px;
+            border: none;
+            border-radius: 10px;
+        }
+        .quiz {
+            background: linear-gradient(to right, #ffcccc, #ccffcc, #ccccff, #ffffff);
+            padding: 20px;
+            border-radius: 10px;
+            margin-top: 20px;
+            text-align: center;
+        }
+        .quiz button {
+            background: #4a90e2;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 5px;
+            cursor: pointer;
+            margin: 5px;
+        }
+        .quiz button:hover {
+            background: #357abd;
+        }
+        .result {
+            margin-top: 20px;
+            font-weight: bold;
+        }
+        .game-section {
+            background: linear-gradient(to right, #ffcccc, #ccffcc, #ccccff, #ffffff);
+        }
+        .food-option {
+            display: inline-block;
+            margin: 10px;
+            padding: 10px;
+            background: #ffffff;
+            border-radius: 10px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .food-option:hover {
+            transform: scale(1.1);
+        }
+        .score {
+            font-size: 1.5em;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+<body>
+    <header>Edukasi Interaktif: Stunting</header>
+    <div class="container">
+        <!-- Bagian Edukasi Stunting -->
+        <section id="stunting">
+            <h2>Apa itu Stunting?</h2>
+            <p>Stunting adalah kondisi gagal tumbuh pada anak akibat kekurangan gizi kronis, terutama pada 1000 hari pertama kehidupan. Ini menyebabkan tinggi badan anak lebih pendek dari standar usianya dan dapat mempengaruhi perkembangan otak serta kesehatan jangka panjang.</p>
+            <img src="https://source.unsplash.com/featured/?child,growth,stunting" alt="Ilustrasi anak tumbuh">
+            <div class="interactive" onclick="toggleReveal('def')">Klik untuk detail lebih lanjut</div>
+            <div id="def" class="reveal">
+                <p>Menurut WHO, stunting mempengaruhi sekitar 22% anak di bawah 5 tahun di dunia. Faktor utama adalah nutrisi buruk, infeksi, dan lingkungan. Stunting dapat dicegah dengan intervensi dini seperti pemberian ASI eksklusif dan suplementasi nutrisi.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Penyebab Stunting</h2>
+            <ul>
+                <li>Kekurangan nutrisi kronis (protein, vitamin A, zat besi, yodium).</li>
+                <li>Infeksi berulang seperti diare, ISPA, atau malaria.</li>
+                <li>Kurangnya ASI eksklusif dan MP-ASI yang tidak bergizi.</li>
+                <li>Faktor sosial-ekonomi seperti kemiskinan, sanitasi buruk, dan akses kesehatan terbatas.</li>
+                <li>Kehamilan remaja atau jarak kehamilan yang terlalu dekat.</li>
+            </ul>
+            <iframe src="https://www.youtube.com/embed/example-video-id" title="Video Penyebab Stunting"></iframe> <!-- Ganti dengan video YouTube nyata, misalnya dari UNICEF -->
+        </section>
+
+        <section>
+            <h2>Gejala Stunting</h2>
+            <p>Gejala stunting tidak selalu terlihat jelas di awal, tetapi dapat terdeteksi melalui pengukuran tinggi badan dan berat badan. Gejala umum meliputi:</p>
+            <ul>
+                <li>Tinggi badan anak lebih pendek dari standar usia.</li>
+                <li>Berat badan rendah atau kurus.</li>
+                <li>Perkembangan motorik dan kognitif terhambat (misalnya, anak terlambat belajar berjalan atau berbicara).</li>
+                <li>Risiko penyakit kronis seperti diabetes atau penyakit jantung di masa dewasa.</li>
+                <li>Kelelahan kronis dan sistem kekebalan tubuh lemah.</li>
+            </ul>
+            <img src="https://source.unsplash.com/featured/?symptoms,stunting,child" alt="Gejala stunting">
+        </section>
+
+        <section>
+            <h2>Pencegahan Stunting</h2>
+            <p>Pencegahan stunting dimulai dari kehamilan hingga anak berusia 2 tahun. Langkah-langkah utama:</p>
+            <ul>
+                <li>ASI eksklusif selama 6 bulan pertama.</li>
+                <li>Pemberian MP-ASI yang bergizi dan seimbang (kaya protein, vitamin, dan mineral).</li>
+                <li>Imunisasi lengkap dan pengobatan infeksi dini.</li>
+                <li>Sanitasi yang baik, air bersih, dan higiene.</li>
+                <li>Suplementasi vitamin A, zat besi, dan yodium.</li>
+                <li>Pemantauan pertumbuhan anak secara rutin di posyandu.</li>
+            </ul>
+            <div class="interactive" onclick="toggleReveal('prev')">Tips Pencegahan Tambahan</div>
+            <div id="prev" class="reveal">
+                <p>Konsumsi makanan lokal yang kaya nutrisi seperti ikan, telur, sayuran hijau, dan buah-buahan. Edukasi ibu hamil tentang nutrisi dan istirahat cukup juga penting. Program pemerintah seperti PMT (Pemberian Makanan Tambahan) dapat membantu.</p>
+            </div>
+        </section>
+
+        <section>
+            <h2>Penanganan Stunting</h2>
+            <p>Jika stunting sudah terjadi, penanganan fokus pada pemulihan nutrisi dan pengobatan komplikasi. Langkah-langkah:</p>
+            <ul>
+                <li>Suplementasi nutrisi intensif (misalnya, susu formula khusus atau tablet nutrisi).</li>
+                <li>Pengobatan infeksi dan penyakit penyerta.</li>
+                <li>Intervensi dini untuk stimulasi perkembangan anak (misalnya, terapi fisik dan edukasi).</li>
+                <li>Konsultasi dengan dokter spesialis gizi atau ahli anak.</li>
+                <li>Monitoring jangka panjang untuk mencegah kekambuhan.</li>
+            </ul>
+            <img src="https://source.unsplash.com/featured/?treatment,stunting,child" alt="Penanganan stunting">
+            <div class="interactive" onclick="toggleReveal('treat')">Informasi Tambahan Penanganan</div>
+            <div id="treat" class="reveal">
+                <p>Penanganan stunting membutuhkan waktu dan komitmen keluarga. Jika anak berusia di bawah 2 tahun, pemulihan bisa mencapai 100% dengan intervensi tepat. Untuk anak yang lebih tua, fokus pada pencegahan komplikasi dan dukungan pendidikan.</p>
+            </div>
+        </section>
+
+        <!-- Game Kuis Stunting -->
+        <section class="game-section">
+            <h2>Game Kuis: Pilih Makanan untuk Mencegah Stunting</h2>
+            <p>Jawab 5 soal dengan memilih makanan yang baik untuk mencegah stunting. Skor maksimal 5! Pilih opsi yang kaya nutrisi seperti protein, vitamin, atau zat besi.</p>
+            <div class="quiz">
+                <div id="question1">
+                    <p>Soal 1: Mana yang kaya protein untuk pertumbuhan anak?</p>
+                    <div class="food-option" onclick="answer(1, 'ayam')">Ayam</div>
+                    <div class="food-option" onclick="answer(1, 'soda')">Soda</div>
+                </div>
+                <div id="question2" style="display:none;">
+                    <p>Soal 2: Mana yang kaya vitamin A untuk kesehatan mata dan kulit?</p>
+                    <div class="food-option" onclick="answer(2, 'wortel')">Wortel</div>
+                    <div class="food-option" onclick="answer(2, 'kue')">Kue</div>
+                </div>
+                <div id="question3" style="display:none;">
+                    <p>Soal 3: Mana yang baik untuk ibu menyusui dan nutrisi anak?</p>
+                    <div class="food-option" onclick="answer(3, 'ikan')">Ikan</div>
+                    <div class="food-option" onclick="answer(3, 'junk')">Junk Food</div>
+                </div>
+                <div id="question4" style="display:none;">
+                    <p>Soal 4: Mana yang kaya zat besi untuk mencegah anemia?</p>
+                    <div class="food-option" onclick="answer(4, 'bayam')">Bayam</div>
+                    <div class="food-option" onclick="answer(4, 'roti')">Roti Putih</div>
+                </div>
+                <div id="question5" style="display:none;">
+                    <p>Soal 5: Mana yang membantu pertumbuhan tulang dan otak?</p>
+                    <div class="food-option" onclick="answer(5, 'telur')">Telur</div>
+                    <div class="food-option" onclick="answer(5, 'permen')">Permen</div>
+                </div>
+                <div class="score" id="score">Skor: 0/5</div>
+                <div class="result" id="result"></div>
+            </div>
+        </section>
+    </div>
+
+    <script>
+        function toggleReveal(id) {
+            const el = document.getElementById(id);
+            el.style.display = el.style.display === 'block' ? 'none' : 'block';
+        }
+
+        let score = 0;
+        let currentQuestion = 1;
+
+        function answer(q, choice) {
+            const correct = {
+                1: 'ayam',
+                2: 'wortel',
+                3: 'ikan',
+                4: 'bayam',
+                5: 'telur'
+            };
+            if (choice === correct[q]) {
+                score++;
+            }
+            document.getElementById('score').innerText = `Skor: ${score}/${currentQuestion}`;
+            if (currentQuestion < 5) {
+                document.getElementById(`question${currentQuestion}`).style.display = 'none';
+                currentQuestion++;
+                document.getElementById(`question${currentQuestion}`).style.display = 'block';
+            } else {
+                document.getElementById('result').innerText = `Selesai! Skor akhir: ${score}/5. ${score >= 4 ? 'Bagus! Kamu paham nutrisi untuk mencegah stunting.' : 'Coba lagi untuk belajar lebih banyak!'}`;
+            }
+        }
+    </script>
+</body>
+</html>
